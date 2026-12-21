@@ -1,0 +1,24 @@
+{
+  "name": "gogaku-drill",
+  "version": "1.0.0",
+  "description": "語学テキストの写真から文を取り込み、日本語を見て書く練習をするPWA",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "idb": "^8.0.4"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "^6.2.9",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module"
+}
